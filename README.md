@@ -4,7 +4,7 @@
 
 # Mete Baykal
 
-> Frontend or full-stack engineer
+>  Software engineer
 
 <p align="center">
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=liosdali"><img src="https://www.gitskins.com/api/section/hero?username=liosdali&theme=satan&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F74907199%3Fu%3Df4b03905a8c9dd23a5f1d66dde2d3c857188d2ca%26v%3D4" alt="liosdali hero visual" /></a>
