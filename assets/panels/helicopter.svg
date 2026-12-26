@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" role="img" aria-label="Helicopter flying over contribution mountains. 792 contributions in the last year  |  current streak: 15 days  |  longest: 15 days">
+<style>
+text { font-family: 'Cascadia Mono', Consolas, 'Ubuntu Mono', monospace; fill: #e0f2fe; font-size: 14px; text-anchor: middle; }
+.flip-a { animation: flip .4s steps(1) infinite; }
+.flip-b { animation: flip .4s steps(1) -.2s infinite; }
+.twinkle { animation: twinkle 4s ease-in-out infinite; }
+@keyframes flip { 0% { opacity: 1; } 50% { opacity: 0; } }
+@keyframes twinkle { 0%, 100% { opacity: 1; } 50% { opacity: .25; } }
+.cloud { animation: cloud 9s ease-in-out infinite alternate; }
+@keyframes cloud { to { transform: translateX(60px); } }
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; }
+  .flip-b, .motion { display: none; }
+}
+</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#0c4a6e"/><stop offset="1" stop-color="#7c3aed"/>
+</linearGradient><clipPath id="panel"><rect width="900" height="320" rx="18"/></clipPath></defs>
+<g clip-path="url(#panel)">
+<rect width="900" height="320" fill="url(#bg)"/>
+<g transform="translate(80 52)"><g class="cloud"><path fill="#fff" opacity=".35" d="M0 12h12v-8h12v-4h24v4h12v8h12v10H0z"/></g></g><g transform="translate(380 78)"><g class="cloud"><path fill="#fff" opacity=".35" d="M0 12h12v-8h12v-4h24v4h12v8h12v10H0z"/></g></g><g transform="translate(690 46)"><g class="cloud"><path fill="#fff" opacity=".35" d="M0 12h12v-8h12v-4h24v4h12v8h12v10H0z"/></g></g><text x="450" y="30">792 contributions in the last year  |  current streak: 15 days  |  longest: 15 days</text><circle cx="835" cy="72" r="24" fill="#fde68a"/><polygon points="0,320 0,290 34,290 50,290 66,290 82,290 98,290 114,290 130,290 146,290 162,290 178,290 194,290 210,290 226,252 242,290 258,290 274,290 290,290 306,290 322,290 338,290 354,290 370,290 386,290 402,290 418,290 434,290 450,290 466,290 482,290 498,290 514,247 530,247 546,257 562,249 578,279 594,279 610,290 626,268 642,249 658,220 674,259 690,218 706,219 722,209 738,170 754,227 770,249 786,196 802,290 818,247 834,195 850,213 866,160 900,160 900,320" fill="#166534" stroke="#4ade80" stroke-width="2"/><g transform="translate(120 90)"><animateTransform class="motion" attributeName="transform" type="translate" values="-134 244;-10 244;6 244;22 244;38 244;54 244;70 244;86 244;102 244;118 206;134 206;150 206;166 206;182 206;198 206;214 206;230 206;246 206;262 244;278 244;294 244;310 244;326 244;342 244;358 244;374 244;390 244;406 201;422 201;438 201;454 201;470 201;486 201;502 201;518 201;534 201;550 174;566 174;582 172;598 172;614 163;630 124;646 124;662 124;678 124;694 124;710 124;726 124;742 124;758 114;774 114;790 114;806 114;822 114;926 114" keyTimes="0;0.117;0.1321;0.1472;0.1623;0.1774;0.1925;0.2075;0.2226;0.2377;0.2528;0.2679;0.283;0.2981;0.3132;0.3283;0.3434;0.3585;0.3736;0.3887;0.4038;0.4189;0.434;0.4491;0.4642;0.4792;0.4943;0.5094;0.5245;0.5396;0.5547;0.5698;0.5849;0.6;0.6151;0.6302;0.6453;0.6604;0.6755;0.6906;0.7057;0.7208;0.7358;0.7509;0.766;0.7811;0.7962;0.8113;0.8264;0.8415;0.8566;0.8717;0.8868;0.9019;1" dur="24s" repeatCount="indefinite"/><path fill="#cbd5e1" d="M40 4h4v4h-4z"/><path fill="#f97316" d="M0 8h4v4h-4zM0 12h4v4h-4zM4 12h4v4h-4zM4 16h4v4h-4zM8 16h4v4h-4zM12 16h4v4h-4zM16 16h4v4h-4zM20 16h4v4h-4zM24 16h4v4h-4z"/><path fill="#fbbf24" d="M32 8h4v4h-4zM36 8h4v4h-4zM40 8h4v4h-4zM44 8h4v4h-4zM48 8h4v4h-4zM52 8h4v4h-4zM28 12h4v4h-4zM32 12h4v4h-4zM36 12h4v4h-4zM40 12h4v4h-4zM44 12h4v4h-4zM56 12h4v4h-4zM28 16h4v4h-4zM32 16h4v4h-4zM36 16h4v4h-4zM40 16h4v4h-4zM44 16h4v4h-4zM60 16h4v4h-4zM32 20h4v4h-4zM36 20h4v4h-4zM40 20h4v4h-4zM44 20h4v4h-4zM48 20h4v4h-4zM52 20h4v4h-4zM56 20h4v4h-4zM60 20h4v4h-4z"/><path fill="#7dd3fc" d="M48 12h4v4h-4zM52 12h4v4h-4zM48 16h4v4h-4zM52 16h4v4h-4zM56 16h4v4h-4z"/><path fill="#e2e8f0" d="M36 24h4v4h-4zM56 24h4v4h-4zM28 28h4v4h-4zM32 28h4v4h-4zM36 28h4v4h-4zM40 28h4v4h-4zM44 28h4v4h-4zM48 28h4v4h-4zM52 28h4v4h-4zM56 28h4v4h-4zM60 28h4v4h-4zM64 28h4v4h-4z"/><g class="flip-a"><path fill="#f8fafc" d="M8 0h4v4h-4zM12 0h4v4h-4zM16 0h4v4h-4zM20 0h4v4h-4zM24 0h4v4h-4zM28 0h4v4h-4zM32 0h4v4h-4zM36 0h4v4h-4zM40 0h4v4h-4zM44 0h4v4h-4zM48 0h4v4h-4zM52 0h4v4h-4zM56 0h4v4h-4zM60 0h4v4h-4zM64 0h4v4h-4zM68 0h4v4h-4z"/></g><g class="flip-b"><path fill="#f8fafc" d="M28 0h4v4h-4zM32 0h4v4h-4zM36 0h4v4h-4zM40 0h4v4h-4zM44 0h4v4h-4zM48 0h4v4h-4zM52 0h4v4h-4z"/></g></g>
+</g>
+</svg>
