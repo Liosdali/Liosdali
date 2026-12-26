@@ -12,6 +12,10 @@ I'm **Mete**, a software engineer from **Ankara**. I work on backend and full-st
 
 <img src="assets/stack.svg" alt="Backend: Java, Spring Boot, PostgreSQL, Docker. Games and simulation: C++, Unreal Engine, C#, Unity, Godot. Tools and web: Python, HTML, CSS, Git." width="100%" />
 
+## Contributions
+
+<img src="assets/koi-pond.svg" alt="Animated pixel-art koi pond showing my GitHub contributions over the last year" width="100%" />
+
 ## Featured projects
 
 <p align="center">
