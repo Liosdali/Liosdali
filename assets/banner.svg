@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Mete Baykal - Software Engineer, Backend and Full-Stack Developer">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1026"/>
+      <stop offset="0.55" stop-color="#2a1557"/>
+      <stop offset="1" stop-color="#0e3a5c"/>
+    </linearGradient>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7dd3fc"/>
+      <stop offset="0.5" stop-color="#c4b5fd"/>
+      <stop offset="1" stop-color="#f9a8d4"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="340" rx="22"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; text-anchor: middle; }
+    .star { fill: #fff; animation: twinkle 3s ease-in-out infinite; }
+    .s2 { animation-delay: 1s; }
+    .s3 { animation-delay: 2s; }
+    .role { font-size: 28px; fill: #e2e8f0; opacity: 0; animation: cycle 12s linear infinite; }
+    .r1 { opacity: 1; }
+    .r2 { animation-delay: 4s; }
+    .r3 { animation-delay: 8s; }
+    .wave { animation: drift 14s linear infinite; }
+    .w2 { animation-duration: 9s; }
+    @keyframes twinkle { 0%, 100% { opacity: .2; } 50% { opacity: 1; } }
+    @keyframes cycle { 0% { opacity: 0; } 4%, 29% { opacity: 1; } 33%, 100% { opacity: 0; } }
+    @keyframes drift { from { transform: translateX(0); } to { transform: translateX(-1200px); } }
+    @media (prefers-reduced-motion: reduce) {
+      .star, .role, .wave { animation: none; }
+    }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="340" fill="url(#sky)"/>
+    <g>
+      <circle class="star" cx="90" cy="60" r="2"/>
+      <circle class="star s2" cx="210" cy="150" r="1.5"/>
+      <circle class="star s3" cx="150" cy="225" r="2"/>
+      <circle class="star s2" cx="330" cy="40" r="2.5"/>
+      <circle class="star s3" cx="470" cy="50" r="1.5"/>
+      <circle class="star" cx="720" cy="35" r="2"/>
+      <circle class="star s3" cx="880" cy="80" r="2.5"/>
+      <circle class="star s2" cx="1010" cy="45" r="1.5"/>
+      <circle class="star" cx="1110" cy="140" r="2"/>
+      <circle class="star s2" cx="970" cy="215" r="2"/>
+    </g>
+    <text x="600" y="130" font-size="76" font-weight="800" fill="url(#name)">Mete Baykal</text>
+    <text class="role r1" x="600" y="188">Software Engineer</text>
+    <text class="role r2" x="600" y="188">Backend &amp; Full-Stack Developer</text>
+    <text class="role r3" x="600" y="188">Games · Simulations · Developer Tools</text>
+    <text x="600" y="232" font-size="18" fill="#94a3b8">Ankara, Türkiye</text>
+    <path class="wave" fill="#38bdf8" fill-opacity="0.18" d="M0 285 q150 -35 300 0 t300 0 t300 0 t300 0 t300 0 t300 0 t300 0 t300 0 V340 H0 Z"/>
+    <path class="wave w2" fill="#c084fc" fill-opacity="0.22" d="M0 305 q100 -28 200 0 t200 0 t200 0 t200 0 t200 0 t200 0 t200 0 t200 0 t200 0 t200 0 t200 0 t200 0 V340 H0 Z"/>
+  </g>
+</svg>

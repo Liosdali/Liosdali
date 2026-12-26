@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="Tech stack">
+  <style>
+    text { font-family: 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; font-size: 20px; fill: #f1f5f9; text-anchor: middle; }
+    .label { font-size: 19px; font-weight: 700; text-anchor: start; }
+    rect.chip { fill: #1e293b; stroke-width: 2; }
+  </style>
+  <rect width="1200" height="240" rx="22" fill="#0b1026"/>
+
+  <text class="label" x="40" y="55" style="fill:#7dd3fc">Backend</text>
+  <g stroke="#38bdf8">
+    <rect class="chip" x="300" y="28" width="150" height="42" rx="21"/>
+    <rect class="chip" x="465" y="28" width="150" height="42" rx="21"/>
+    <rect class="chip" x="630" y="28" width="150" height="42" rx="21"/>
+    <rect class="chip" x="795" y="28" width="150" height="42" rx="21"/>
+  </g>
+  <text x="375" y="56">Java</text>
+  <text x="540" y="56">Spring Boot</text>
+  <text x="705" y="56">PostgreSQL</text>
+  <text x="870" y="56">Docker</text>
+
+  <text class="label" x="40" y="127" style="fill:#c4b5fd">Games &amp; Simulation</text>
+  <g stroke="#a78bfa">
+    <rect class="chip" x="300" y="100" width="150" height="42" rx="21"/>
+    <rect class="chip" x="465" y="100" width="180" height="42" rx="21"/>
+    <rect class="chip" x="660" y="100" width="150" height="42" rx="21"/>
+    <rect class="chip" x="825" y="100" width="150" height="42" rx="21"/>
+    <rect class="chip" x="990" y="100" width="150" height="42" rx="21"/>
+  </g>
+  <text x="375" y="128">C++</text>
+  <text x="555" y="128">Unreal Engine</text>
+  <text x="735" y="128">C#</text>
+  <text x="900" y="128">Unity</text>
+  <text x="1065" y="128">Godot</text>
+
+  <text class="label" x="40" y="199" style="fill:#f9a8d4">Tools &amp; Web</text>
+  <g stroke="#f472b6">
+    <rect class="chip" x="300" y="172" width="150" height="42" rx="21"/>
+    <rect class="chip" x="465" y="172" width="150" height="42" rx="21"/>
+    <rect class="chip" x="630" y="172" width="150" height="42" rx="21"/>
+    <rect class="chip" x="795" y="172" width="150" height="42" rx="21"/>
+  </g>
+  <text x="375" y="200">Python</text>
+  <text x="540" y="200">HTML</text>
+  <text x="705" y="200">CSS</text>
+  <text x="870" y="200">Git</text>
+</svg>

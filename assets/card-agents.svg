@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 160" width="440" height="160">
+  <style>text { font-family: 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #cbd5e1; font-size: 15px; }</style>
+  <rect x="2" y="2" width="436" height="156" rx="16" fill="#0f172a" stroke="#fb7185" stroke-width="2"/>
+  <text x="24" y="42" style="font-size:21px;font-weight:700;fill:#fda4af">AI Agent Skills</text>
+  <text x="24" y="74">Installable kits for AI-agent projects:</text>
+  <text x="24" y="96">structure guides, rules and checks.</text>
+  <text x="24" y="135" style="font-size:13px;fill:#94a3b8">Python · Shell</text>
+</svg>
