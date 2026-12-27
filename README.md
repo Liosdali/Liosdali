@@ -16,6 +16,10 @@ I'm **Mete**, a software engineer from **Ankara**. I work on backend and full-st
 
 <img src="assets/koi-pond.svg" alt="Animated pixel-art koi pond showing my GitHub contributions over the last year" width="100%" />
 
+## Activity
+
+<img src="assets/activity.svg" alt="Animated summary of my contribution activity over the last year" width="100%" />
+
 ## Featured projects
 
 <p align="center">
