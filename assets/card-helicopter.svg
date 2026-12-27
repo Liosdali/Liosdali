@@ -1,8 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 160" width="440" height="160">
-  <style>text { font-family: 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #cbd5e1; font-size: 15px; }</style>
-  <rect x="2" y="2" width="436" height="156" rx="16" fill="#0f172a" stroke="#34d399" stroke-width="2"/>
-  <text x="24" y="42" style="font-size:21px;font-weight:700;fill:#6ee7b7">Helicopter Simulator</text>
-  <text x="24" y="74">A virtual-reality helicopter simulation</text>
-  <text x="24" y="96">built for VR headsets.</text>
-  <text x="24" y="135" style="font-size:13px;fill:#94a3b8">Unity · C# · VR</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 220" width="440" height="220" role="img" aria-label="Helicopter Simulator: A virtual-reality helicopter simulation built for VR headsets.">
+<style>
+text { font-family: 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; fill: #cbd5e1; }
+.ground { animation: approach 3s cubic-bezier(.5, 0, 1, 1) infinite; }
+@keyframes approach { from { transform: translateY(0); opacity: .1; } to { transform: translateY(50px); opacity: 1; } }
+.hover { animation: hover 2.6s ease-in-out infinite alternate; }
+@keyframes hover { from { transform: translate(-6px, -5px) rotate(0deg); } to { transform: translate(6px, 7px); } }
+.glint { stroke-dasharray: 140 860; animation: orbit 5s linear infinite; }
+@keyframes orbit { to { stroke-dashoffset: -1000; } }
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; }
+  .motion { display: none; }
+}
+</style>
+<defs><clipPath id="strip"><path d="M2 18Q2 2 18 2H422Q438 2 438 18V96H2Z"/></clipPath></defs><rect x="2" y="2" width="436" height="216" rx="16" fill="#0f172a"/><g clip-path="url(#strip)"><rect width="440" height="96" fill="#34d399" opacity=".08"/><line x1="220" y1="46" x2="-200" y2="96" stroke="#34d399" opacity=".45"/><line x1="220" y1="46" x2="-128" y2="96" stroke="#34d399" opacity=".45"/><line x1="220" y1="46" x2="-56" y2="96" stroke="#34d399" opacity=".45"/><line x1="220" y1="46" x2="16" y2="96" stroke="#34d399" opacity=".45"/><line x1="220" y1="46" x2="88" y2="96" stroke="#34d399" opacity=".45"/><line x1="220" y1="46" x2="160" y2="96" stroke="#34d399" opacity=".45"/><line x1="220" y1="46" x2="232" y2="96" stroke="#34d399" opacity=".45"/><line x1="220" y1="46" x2="304" y2="96" stroke="#34d399" opacity=".45"/><line x1="220" y1="46" x2="376" y2="96" stroke="#34d399" opacity=".45"/><line x1="220" y1="46" x2="448" y2="96" stroke="#34d399" opacity=".45"/><line x1="220" y1="46" x2="520" y2="96" stroke="#34d399" opacity=".45"/><line x1="220" y1="46" x2="592" y2="96" stroke="#34d399" opacity=".45"/><line class="ground" x1="0" y1="46" x2="440" y2="46" stroke="#34d399" style="animation-delay:-0.0s"/><line class="ground" x1="0" y1="46" x2="440" y2="46" stroke="#34d399" style="animation-delay:-0.5s"/><line class="ground" x1="0" y1="46" x2="440" y2="46" stroke="#34d399" style="animation-delay:-1.0s"/><line class="ground" x1="0" y1="46" x2="440" y2="46" stroke="#34d399" style="animation-delay:-1.5s"/><line class="ground" x1="0" y1="46" x2="440" y2="46" stroke="#34d399" style="animation-delay:-2.0s"/><line class="ground" x1="0" y1="46" x2="440" y2="46" stroke="#34d399" style="animation-delay:-2.5s"/><g class="hover"><path d="M188 36h20M232 36h20M208 36l12 9 12-9" fill="none" stroke="#fff" stroke-width="3"/></g></g><rect x="2" y="96" width="436" height="1" fill="#34d399" opacity=".5"/><rect x="2" y="2" width="436" height="216" rx="16" fill="none" stroke="#34d399" stroke-width="2" opacity=".55"/><rect class="glint motion" x="2" y="2" width="436" height="216" rx="16" fill="none" stroke="#fff" stroke-width="2" pathLength="1000"/><text x="24" y="128" style="font-size:21px;font-weight:700;fill:#34d399">Helicopter Simulator</text><text x="24" y="155" style="font-size:15px">A virtual-reality helicopter simulation</text><text x="24" y="175" style="font-size:15px">built for VR headsets.</text><circle cx="30" cy="197" r="5" fill="#178600"/><text x="42" y="202" style="font-size:13px;fill:#94a3b8">Unity · C# · VR</text>
 </svg>
